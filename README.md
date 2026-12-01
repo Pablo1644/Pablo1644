@@ -140,13 +140,13 @@ categories. - Developed pivot tables and an interactive Excel dashboard.
 
   Obszar / Area           Technologie / Technologies
   ----------------------- -----------------------------------
-  Data Analysis / Analiza danych              SQL, MySQL, SQL Server
-  Business Intelligence / Analiza biznesowa   Power BI, DAX
-  Data Processing /Procesowanie danych        Python, Pandas
-  Spreadsheets/ Arkusze                       Microsoft Excel, Pivot Tables
-  Visualization/Wizualizacja                  Power BI, Matplotlib
-  Programming/Programowanie                   Python, Java
-  Other/Inne                                  Git, GitHub, OCR, Data Automation
+  Data Analysis / Analiza danych              SQL, MySQL, SQL Server </br>
+  Business Intelligence / Analiza biznesowa   Power BI, DAX </br>
+  Data Processing /Procesowanie danych        Python, Pandas </br>
+  Spreadsheets/ Arkusze                       Microsoft Excel, Pivot Tables </br>
+  Visualization/Wizualizacja                  Power BI, Matplotlib </br>
+  Programming/Programowanie                   Python, Java </br>
+  Other/Inne                                  Git, GitHub, OCR, Data Automation </br>
 
 ------------------------------------------------------------------------
 
